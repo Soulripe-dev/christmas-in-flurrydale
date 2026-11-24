@@ -1,14 +1,14 @@
 {
   "id": "christmas-in-flurrydale",
   "title": "Christmas in Flurrydale",
-  "version": "0.1.1",
+  "version": "1.0.0",
   "description": "A festive Pathfinder 2e adventure for level 6: the heroes are pulled into an enchanted snow globe and must find the maintenance hatch while a gremlin gang sabotages the toy villagers' Christmas.",
   "url": "http://192.168.0.100:4500/localadmin/Christmas-in-flurrydale",
   "manifest": "http://192.168.0.100:4500/localadmin/Christmas-in-flurrydale/raw/branch/main/module.json",
-  "download": "http://192.168.0.100:4500/localadmin/Christmas-in-flurrydale/releases/download/v0.1.1/module.zip",
+  "download": "http://192.168.0.100:4500/localadmin/Christmas-in-flurrydale/releases/download/v1.0.0/module.zip",
   "compatibility": {
     "minimum": "13",
-    "verified": "13"
+    "verified": "14"
   },
   "authors": [
     {
