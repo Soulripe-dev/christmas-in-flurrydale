@@ -1,0 +1,125 @@
+/* ==========================================================================
+   Christmas in Flurrydale: journal styles
+   Usage: wrap a journal page in <div class="cif"> ... </div>.
+   Only plain HTML with class names is used, so the Foundry editor keeps it.
+   ========================================================================== */
+
+.cif {
+  --cif-red: #5e0000;
+  --cif-gold: #a07a2c;
+  --cif-ink: #2b1d0e;
+  --cif-head: "Roboto Condensed", "Signika", sans-serif;
+  --cif-body: "Gelasio", "Vollkorn", serif;
+  --cif-hand: "La Belle Aurore", cursive;
+
+  background: url("../../../systems/pf2e/assets/sheet/parchment.webp") center / cover;
+  border: 2px solid var(--cif-gold);
+  box-shadow: inset 0 0 50px rgba(110, 70, 20, 0.3);
+  padding: 24px 30px 20px;
+  font-family: var(--cif-body);
+  color: var(--cif-ink);
+  line-height: 1.5;
+}
+
+/* Headings */
+.cif h1,
+.cif h2,
+.cif h3,
+.cif h4 {
+  font-family: var(--cif-head);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--cif-red);
+  letter-spacing: 0.04em;
+  border: none;
+  text-shadow: none;
+}
+.cif h1 { font-size: 2em; margin: 0 0 2px 0; letter-spacing: 0.05em; }
+.cif h2 {
+  font-size: 1.35em;
+  margin: 18px 0 6px 0;
+  padding-bottom: 2px;
+  border-bottom: 2px solid var(--cif-gold);
+}
+.cif h3 { font-size: 1.05em; margin: 12px 0 4px 0; }
+.cif h4 { font-size: 0.95em; margin: 10px 0 2px 0; }
+
+.cif p { margin: 0 0 8px 0; }
+.cif ul,
+.cif ol { margin: 0 0 8px 0; padding-left: 20px; }
+
+/* Small line under the title */
+.cif .cif-subtitle {
+  font-family: var(--cif-head);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.8em;
+  color: var(--cif-gold);
+  margin: 0 0 10px 0;
+}
+
+.cif hr {
+  border: none;
+  border-top: 3px double var(--cif-gold);
+  margin: 0 0 12px 0;
+  background: none;
+}
+
+/* Read-aloud text */
+.cif .cif-readaloud {
+  border: 2px solid var(--cif-gold);
+  outline: 1px solid var(--cif-red);
+  outline-offset: 2px;
+  background: rgba(160, 122, 44, 0.13);
+  padding: 10px 14px;
+  margin: 10px 0 14px 0;
+  font-style: italic;
+  line-height: 1.55;
+}
+.cif .cif-readaloud p:last-child { margin-bottom: 0; }
+
+/* GM information box (Roleplaying, Concern, ...) */
+.cif .cif-gm {
+  border-left: 4px solid var(--cif-red);
+  background: rgba(255, 248, 230, 0.55);
+  padding: 8px 14px;
+  margin: 8px 0 12px 0;
+}
+.cif .cif-gm > :last-child { margin-bottom: 0; }
+.cif .cif-label {
+  font-family: var(--cif-head);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--cif-red);
+  font-size: 0.9em;
+  margin: 0 0 4px 0;
+}
+
+/* Tables (e.g. the Register of Footprints) */
+.cif table {
+  width: 100%;
+  border-collapse: collapse;
+  border: none;
+  background: transparent;
+}
+.cif table tr { background: transparent; border: none; }
+.cif table tr:nth-child(even) { background: rgba(94, 0, 0, 0.06); }
+.cif table th,
+.cif table td { border: none; padding: 8px 12px; vertical-align: top; }
+.cif table th {
+  font-family: var(--cif-head);
+  text-transform: uppercase;
+  color: var(--cif-red);
+  text-align: left;
+  border-bottom: 2px solid var(--cif-gold);
+}
+
+/* Centered text, signatures */
+.cif .cif-center { text-align: center; }
+.cif .cif-signature {
+  text-align: right;
+  font-family: var(--cif-hand);
+  font-size: 1.9em;
+  color: #1d1a3a;
+  margin: 8px 0 0 0;
+}
