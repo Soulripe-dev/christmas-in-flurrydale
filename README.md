@@ -35,7 +35,13 @@ Tested with Foundry 13.351 (PF2e 7.10) and 14.370 (PF2e 8.7.1).
 
 ## Feedback
 
-Found a bug or have a story from your table? Please open an [issue](https://github.com/Soulripe-dev/christmas-in-flurrydale/issues).
+Found a bug? Please open an [issue](https://github.com/Soulripe-dev/christmas-in-flurrydale/issues).
+
+Ran the adventure with your group? Share your story on [Ko-fi](https://ko-fi.com/K4O02B7XVG), I would love to hear how it went!
+
+## Support
+
+This adventure is free. If you had fun with it, you can [buy me a coffee on Ko-fi](https://ko-fi.com/K4O02B7XVG). It helps with assets and software, and it's really nice to know someone out there is using it.
 
 ## Credits
 
