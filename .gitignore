@@ -2,3 +2,5 @@ packs/*/LOCK
 packs/*/LOG
 packs/*/LOG.old
 *.zip
+Thumbs.db
+desktop.ini
