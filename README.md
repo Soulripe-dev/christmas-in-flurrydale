@@ -2,9 +2,9 @@
 
 # Christmas in Flurrydale
 
-A festive Pathfinder 2e adventure for four **level 6** heroes (about 3 to 5 sessions), ready to play in Foundry VTT.
+A festive Pathfinder 2e adventure for four **level 6** players (about 3 to 5 sessions), ready to play in Foundry VTT.
 
-The heroes are pulled into an enchanted snow globe. Inside, the little village of Flurrydale is getting ready for Christmas, but a gremlin gang is sabotaging the festival. To get home again, the party has to find the maintenance hatch of the globe and set things right along the way.
+The party is pulled into an enchanted snow globe. Inside, the little village of Flurrydale is getting ready for Christmas, but a gremlin gang is sabotaging the festival. To get home again, the party has to find the maintenance hatch of the globe and set things right along the way.
 
 ## What's inside
 
@@ -40,3 +40,7 @@ Found a bug or have a story from your table? Please open an [issue](https://gith
 ## Credits
 
 Maps created using assets from [Forgotten Adventures](https://www.forgotten-adventures.net). Forgotten Adventures is not affiliated with and does not endorse this adventure.
+
+## About AI use
+
+The maps were built by hand in Dungeondraft. Parts of the adventure text and the macros were written with the help of AI tools, and the NPC tokens and portraits were created with AI image tools. I edited and playtested everything myself.
