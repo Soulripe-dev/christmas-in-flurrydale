@@ -2,7 +2,7 @@
   "id": "christmas-in-flurrydale",
   "title": "Christmas in Flurrydale",
   "version": "1.0.0",
-  "description": "A festive Pathfinder 2e adventure for level 6: the heroes are pulled into an enchanted snow globe and must find the maintenance hatch while a gremlin gang sabotages the toy villagers' Christmas.",
+  "description": "A festive Pathfinder 2e adventure for level 6: the heroes are pulled into an enchanted snow globe and must find the maintenance hatch while a gremlin gang sabotages the toy villagers' Christmas. Maps created using assets from Forgotten Adventures (www.forgotten-adventures.net).",
   "url": "http://192.168.0.100:4500/localadmin/Christmas-in-flurrydale",
   "manifest": "http://192.168.0.100:4500/localadmin/Christmas-in-flurrydale/raw/branch/main/module.json",
   "download": "http://192.168.0.100:4500/localadmin/Christmas-in-flurrydale/releases/download/v1.0.0/module.zip",
