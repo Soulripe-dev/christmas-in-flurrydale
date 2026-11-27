@@ -1,0 +1,42 @@
+![Christmas in Flurrydale](docs/banner.jpg)
+
+# Christmas in Flurrydale
+
+A festive Pathfinder 2e adventure for four **level 6** heroes (about 3 to 5 sessions), ready to play in Foundry VTT.
+
+The heroes are pulled into an enchanted snow globe. Inside, the little village of Flurrydale is getting ready for Christmas, but a gremlin gang is sabotaging the festival. To get home again, the party has to find the maintenance hatch of the globe and set things right along the way.
+
+## What's inside
+
+- 5 scenes with walls, doors, lighting and sounds
+- Journals with the full adventure text, NPCs and handouts
+- Actors for all NPCs and creatures
+- Puzzle macros for the interactive parts of the adventure
+- No extra module dependencies, only the PF2e system
+
+## Installation
+
+1. In Foundry, open **Add-on Modules** and click **Install Module**.
+2. Paste this manifest URL at the bottom and click **Install**:
+
+   ```
+   https://github.com/Soulripe-dev/christmas-in-flurrydale/releases/latest/download/module.json
+   ```
+
+3. Activate the module in your PF2e world.
+4. Open the compendium **Christmas in Flurrydale** and import the adventure.
+
+## Requirements
+
+- Foundry VTT v13 or newer
+- Pathfinder Second Edition (pf2e) system
+
+Tested with Foundry 13.351 (PF2e 7.10) and 14.370 (PF2e 8.7.1).
+
+## Feedback
+
+Found a bug or have a story from your table? Please open an [issue](https://github.com/Soulripe-dev/christmas-in-flurrydale/issues).
+
+## Credits
+
+Maps created using assets from [Forgotten Adventures](https://www.forgotten-adventures.net). Forgotten Adventures is not affiliated with and does not endorse this adventure.

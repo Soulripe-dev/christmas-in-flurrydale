@@ -3,9 +3,10 @@
   "title": "Christmas in Flurrydale",
   "version": "1.0.0",
   "description": "A festive Pathfinder 2e adventure for level 6: the heroes are pulled into an enchanted snow globe and must find the maintenance hatch while a gremlin gang sabotages the toy villagers' Christmas. Maps created using assets from Forgotten Adventures (www.forgotten-adventures.net).",
-  "url": "http://192.168.0.100:4500/localadmin/Christmas-in-flurrydale",
-  "manifest": "http://192.168.0.100:4500/localadmin/Christmas-in-flurrydale/raw/branch/main/module.json",
-  "download": "http://192.168.0.100:4500/localadmin/Christmas-in-flurrydale/releases/download/v1.0.0/module.zip",
+  "url": "https://github.com/Soulripe-dev/christmas-in-flurrydale",
+  "manifest": "https://github.com/Soulripe-dev/christmas-in-flurrydale/releases/latest/download/module.json",
+  "download": "https://github.com/Soulripe-dev/christmas-in-flurrydale/releases/download/v1.0.0/module.zip",
+  "bugs": "https://github.com/Soulripe-dev/christmas-in-flurrydale/issues",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -13,7 +14,8 @@
   "authors": [
     {
       "name": "Fabian Wilhelm",
-      "flags": {}
+      "flags": {},
+      "url": "https://github.com/Soulripe-dev"
     }
   ],
   "flags": {
